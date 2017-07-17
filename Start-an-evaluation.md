@@ -1,6 +1,6 @@
 ## Load file
 
-The first step is to load an Erlang file (*.erl).  
+The first step to start an evaluation is to load an Erlang file (*.erl).  
 To do this, select the "File" item from the menu bar, then select "Open":
 
 ![Open file](https://github.com/mistupv/rev-erlang/blob/screens/open-file.png?raw=true)
