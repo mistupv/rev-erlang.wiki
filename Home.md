@@ -1,3 +1,3 @@
-Welcome to the rev-erlang wiki!
+Welcome to the `rev-erlang` wiki!
 
-Here, we will show you how to compile and use the rev-erlang application.
+Here, we will show you how to compile and use the `rev-erlang` application.
