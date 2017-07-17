@@ -6,7 +6,7 @@ The manual mode is meant to perform step-by-step evaluations.
 
 ![Manual mode](https://github.com/mistupv/rev-erlang/blob/screens/manual-mode.png?raw=true)
 
-To use this mode, just type the Pid (or Message Id) in the `Pid/MsgId` text box, then choose any of the fireable rules.  
+To use this mode, just type the Pid (or Message Id) in the `Pid/MsgId` text box, then choose any of the fireable rules.
 The fireable rule buttons are shown below the `Pid/MsgId` text box, and updated accordingly to the value of the identifier.
 
 The identifiers are shown in the state in the following places:
