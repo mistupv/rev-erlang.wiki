@@ -1,6 +1,7 @@
 ## Load file
 
-The first step is to load an Erlang file (*.erl). To do this, select the "File" item from the menu bar, then select "Open":
+The first step is to load an Erlang file (*.erl).  
+To do this, select the "File" item from the menu bar, then select "Open":
 
 ![Open file](https://github.com/mistupv/rev-erlang/blob/screens/open-file.png?raw=true)
 
@@ -10,7 +11,7 @@ Once you select the file, the application will try to compile the Erlang code to
 * If the compilation is successful, it will show the Core Erlang code in the Code tab.
 * Otherwise, it will show a message error in the status bar (i.e., the bottom bar).
 
-For instance, loading the file "factorial.erl" from the examples folder will show the associated Core Erlang code as in the following screenshot:
+For instance, loading the file `factorial.erl` from the examples folder will show the associated Core Erlang code as in the following screenshot:
 
 ![Load factorial](https://github.com/mistupv/rev-erlang/blob/screens/load-factorial.png?raw=true)
 
