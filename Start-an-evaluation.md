@@ -18,7 +18,7 @@ For instance, loading the file `factorial.erl` from the examples folder will sho
 ## Start evaluation
 
 To start an evaluation, you have to:
-* Choose a function from "Funs".
+* Choose a function from the "Funs" choicebox.
 * Write the input arguments for the function application.
 * Push the `START` button.
 
