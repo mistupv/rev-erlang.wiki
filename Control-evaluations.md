@@ -1,5 +1,5 @@
-# Manual mode
+## Manual mode
 
-# Automatic mode
-## Forward/Backward steps
-## Normalize
+## Automatic mode
+### Forward/Backward steps
+### Normalize
