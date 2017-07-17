@@ -2,3 +2,4 @@
 * [Compiling](https://github.com/mistupv/rev-erlang/wiki/Compiling)
 * [Start an evaluation](https://github.com/mistupv/rev-erlang/wiki/Start-an-evaluation)
 * [Control evaluations](https://github.com/mistupv/rev-erlang/wiki/Control-evaluations)
+* [FAQ](https://github.com/mistupv/rev-erlang/wiki/FAQ)
