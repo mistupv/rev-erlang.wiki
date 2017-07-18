@@ -20,8 +20,7 @@ If everything goes well, a graphical interface will appear on your screen:
 
 ![GUI screenshot](https://github.com/mistupv/rev-erlang/blob/screens/rev-erlang-init.png?raw=true)
 
-If a message similar to `-bash: ./rev-erlang.sh: Permission denied` appears, use the following commands:
+If a message similar to `-bash: ./rev-erlang.sh: Permission denied` appears, use the following command to give permissions:
 ```
 chmod +x rev-erlang.sh
-./rev-erlang.sh
 ```
