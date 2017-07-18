@@ -13,14 +13,14 @@ The identifiers are shown in the state in the following places:
 * For processes, the Pid is the first element in the process tuple.
 * For messages, the Message Id is the second element in the tuple (that always appears as the second element of the message).
 
-For instance, in the following process:  
+For instance, in the process  
 ```
 {2,[],{},
 apply 'fact'/1
     (42),
 []}
 ```  
-the Pid is `2`, and in the following message:
+the Pid is `2`, and in the message
 ```  
 (3,{'hello',1})
 ```
