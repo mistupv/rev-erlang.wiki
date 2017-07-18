@@ -30,7 +30,7 @@ The following arguments are examples of valid input arguments:
 * Lists: `[1,2,3]`, ...
 
 Let's go back to the factorial example, and assume we have successfully loaded its code.  
-Now, we choose the function `fact/1` and we write `42` as the input argument:
+Now, we choose the function `fact/1` and we write `42` as the input argument.
 
 ![Input factorial](https://github.com/mistupv/rev-erlang/blob/screens/input-factorial.png?raw=true)
 
