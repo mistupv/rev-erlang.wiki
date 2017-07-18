@@ -9,7 +9,7 @@ For instance, if you find a `let X = Y in Z` expression, the associated rule of 
 However, in a reversible semantics, we also declare how the program can run in the backward direction.
 For instance, in the previous example, we can "unevaluate" the resulting expression by going back to the `let X = Y in Z` expression.
 
-## So basically, you've written an interpreter for Erlang, right?
+## So basically, you have written an interpreter for Erlang, right?
 Yes, but this interpreter can evaluate programs both directions (forward and backward).
 
 ## What is this weird code that you show in the Code tab?
@@ -17,3 +17,6 @@ The reversible semantics are defined for a subset of the Core Erlang language. C
 
 ## Then, why am I able to provide Erlang terms as input arguments?
 [We convert](https://github.com/mistupv/rev-erlang/blob/master/src/utils.erl#L294) Erlang terms to Core Erlang terms before starting the evaluation.
+
+## I do not know how to interpret the states shown in the State tab
+We recommend you to read [the paper](http://users.dsic.upv.es/~gvidal/german/lopstr16b/paper.pdf) before trying to do that.
