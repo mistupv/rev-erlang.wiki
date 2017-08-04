@@ -19,4 +19,4 @@ The reversible semantics are defined for a subset of the Core Erlang language. C
 [We convert](https://github.com/mistupv/rev-erlang/blob/master/src/utils.erl#L294) Erlang terms to Core Erlang terms before starting the evaluation.
 
 ## I do not know how to interpret the states shown in the State tab
-We recommend you to read [the paper](http://users.dsic.upv.es/~gvidal/german/lopstr16b/paper.pdf) before trying to do that.
+We recommend you to read [the LOPSTR paper](http://users.dsic.upv.es/~gvidal/german/lopstr16b/paper.pdf) before trying to do that. The implemented semantics is an improved version of the semantics in that paper (submitted for publication).
